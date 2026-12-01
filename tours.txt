@@ -1,0 +1,5 @@
+1,Centro histórico,15.0,20
+2,El Cajas,35.0,12
+3,Ingapirca,45.0,16
+4,Turi,10.0,25
+5,El cajas plus,50.0,20

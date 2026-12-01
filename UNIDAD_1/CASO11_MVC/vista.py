@@ -1,4 +1,5 @@
 class Vista:
+    
     def mostrar_menu(self):
         print("""
     ***************  PAPELERIA  ***************
