@@ -74,7 +74,7 @@ Sistema para registrar tours y las reservas de cupos, separado en Modelo, Vista 
  
 | Prueba | Resultado esperado | Captura |
 |---|---|---|
-| Llenar el formulario: Turi, precio 30, 10 cupos | Datos listos para registrar sobre los 3 tours iniciales (Centro histórico, El Cajas, Ingapirca) | <img src="capturas/registar.png" width="400"> |
+| Llenar el formulario: Turi, precio 30, 10 cupos | Datos listos para registrar sobre los 3 tours iniciales (Centro histórico, El Cajas, Ingapirca) | <img src="UNIDAD_2/Caso1_tours_mvc/capturas/registar.png" width="400"> |
 | Registrar tours nuevos (Turi y Gualaceo) | Reciben los códigos 4 y 5; mensaje «Tour con código 5 ingresado correctamente» | <img src="capturas/registar_2.png" width="400"> |
 | Buscar «Turi» | Se muestra solo el tour 4 | <img src="capturas/buscar.png" width="400"> |
 | Buscar «cajas» en minúsculas | Se encuentra «El Cajas» | <img src="capturas/buscar_2.png" width="400"> |
