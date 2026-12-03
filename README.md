@@ -74,26 +74,26 @@ Sistema para registrar tours y las reservas de cupos, separado en Modelo, Vista 
  
 | Prueba | Resultado esperado | Captura |
 |---|---|---|
-| Llenar el formulario: Turi, precio 30, 10 cupos | Datos listos para registrar sobre los 3 tours iniciales (Centro histórico, El Cajas, Ingapirca) | <img src="UNIDAD_2/Caso1_tours_mvc/capturas/registar.png" width="400"> |
-| Registrar tours nuevos (Turi y Gualaceo) | Reciben los códigos 4 y 5; mensaje «Tour con código 5 ingresado correctamente» | <img src="capturas/registar_2.png" width="400"> |
-| Buscar «Turi» | Se muestra solo el tour 4 | <img src="capturas/buscar.png" width="400"> |
-| Buscar «cajas» en minúsculas | Se encuentra «El Cajas» | <img src="capturas/buscar_2.png" width="400"> |
-| Pulsar «Ver todos» | Se muestran los 5 tours | <img src="capturas/buscar_todos.png" width="400"> |
+| Llenar el formulario: Turi, precio 30, 10 cupos | Datos listos para registrar sobre los 3 tours iniciales (Centro histórico, El Cajas, Ingapirca) | <img src="UNIDAD_2/Caso1_tours_mvc/Capturas/registar.png" width="400"> |
+| Registrar tours nuevos (Turi y Gualaceo) | Reciben los códigos 4 y 5; mensaje «Tour con código 5 ingresado correctamente» | <img src="UNIDAD_2/Caso1_tours_mvc/Capturas/registar_2.png" width="400"> |
+| Buscar «Turi» | Se muestra solo el tour 4 | <img src="UNIDAD_2/Caso1_tours_mvc/Capturas/buscar.png" width="400"> |
+| Buscar «cajas» en minúsculas | Se encuentra «El Cajas» | <img src="UNIDAD_2/Caso1_tours_mvc/Capturas/buscar_2.png" width="400"> |
+| Pulsar «Ver todos» | Se muestran los 5 tours | <img src="UNIDAD_2/Caso1_tours_mvc/Capturas/buscar_todos.png" width="400"> |
  
 ### Reservar y anular
  
 | Prueba | Resultado esperado | Captura |
 |---|---|---|
-| Reserva: código 1, cantidad 3 | Reserva 1 registrada. Total: $45.00. Quedan 17 cupos | <img src="capturas/reservas.png" width="400"> |
-| Tres reservas: tours 1, 2 y 5 | La última muestra: Reserva 3 registrada. Total: $20.00. Quedan 14 cupos | <img src="capturas/reservas_2.png" width="400"> |
-| Anular la reserva 4 | Reserva 4 anulada. Vuelven 2 cupos al tour 3 | <img src="capturas/anular.png" width="400"> |
+| Reserva: código 1, cantidad 3 | Reserva 1 registrada. Total: $45.00. Quedan 17 cupos | <img src="UNIDAD_2/Caso1_tours_mvc/Capturas/reservas.png" width="400"> |
+| Tres reservas: tours 1, 2 y 5 | La última muestra: Reserva 3 registrada. Total: $20.00. Quedan 14 cupos | <img src="UNIDAD_2/Caso1_tours_mvc/Capturas/reservas_2.png" width="400"> |
+| Anular la reserva 4 | Reserva 4 anulada. Vuelven 2 cupos al tour 3 | <img src="UNIDAD_2/Caso1_tours_mvc/Capturas/anular.png" width="400"> |
  
 ### Reporte
  
 | Prueba | Resultado esperado | Captura |
 |---|---|---|
-| Reporte con 3 reservas activas y 2 anuladas | 5 tours, 65 cupos, $205.00 recaudados y ningún tour con menos de 5 cupos | <img src="capturas/reporte.png" width="400"> |
-| Reporte después de más reservas | 40 cupos, 8 activas, 2 anuladas, $770.00; tours 1, 2 y 4 con menos de 5 cupos | <img src="capturas/reporte_2.png" width="400"> |
+| Reporte con 3 reservas activas y 2 anuladas | 5 tours, 65 cupos, $205.00 recaudados y ningún tour con menos de 5 cupos | <img src="UNIDAD_2/Caso1_tours_mvc/Capturas/reporte.png" width="400"> |
+| Reporte después de más reservas | 40 cupos, 8 activas, 2 anuladas, $770.00; tours 1, 2 y 4 con menos de 5 cupos | <img src="UNIDAD_2/Caso1_tours_mvc/Capturas/reporte_2.png" width="400"> |
  
 ### Validaciones
  
