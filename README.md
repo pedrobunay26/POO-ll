@@ -1,6 +1,6 @@
 # POO II · Guía Práctica 2 · Patrón MVC con Qt Designer
  
-**Pareja N.º __ · Caso 01: Tours Cuenca Colonial**
+**Pareja N.º 1 · Caso 01: Tours Cuenca Colonial**
  
 TEC Azuay · POO II · Período 2026-2P
  
