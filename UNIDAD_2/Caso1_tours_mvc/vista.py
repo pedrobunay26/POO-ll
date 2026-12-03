@@ -20,14 +20,12 @@ class Vista(QMainWindow):
             tabla.verticalHeader().setVisible(False)
             tabla.horizontalHeader().setSectionResizeMode(QHeaderView.ResizeMode.Stretch)
 
-        # Anular empieza apagado y se activa al seleccionar una fila
         self.btn_anular.setEnabled(False)
         self.tabla_reservas.itemSelectionChanged.connect(self._actualizar_boton_anular)
 
     def _actualizar_boton_anular(self):
         self.btn_anular.setEnabled(self.tabla_reservas.currentRow() >= 0)
 
-    # ---------- LEER (equivalente a los pedir_... de consola) ----------
     def datos_tour(self):
         nombre = self.txt_nombre.text()
         precio = float(self.txt_precio.text().replace(",", "."))
@@ -48,7 +46,6 @@ class Vista(QMainWindow):
             return None
         return int(self.tabla_reservas.item(fila, 0).text())
 
-    # ---------- MOSTRAR ----------
     def mostrar_tours(self, tours):
         self.tabla_tours.setRowCount(0)
         for t in tours:
@@ -89,7 +86,6 @@ class Vista(QMainWindow):
         self.lbl_estado.setText(f"Error: {texto}")
         QMessageBox.warning(self, "Error", str(texto))
 
-    # ---------- LIMPIAR ----------
     def limpiar_tour(self):
         self.txt_nombre.clear()
         self.txt_precio.clear()

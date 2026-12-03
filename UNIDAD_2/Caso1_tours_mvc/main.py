@@ -7,14 +7,13 @@ from controlador import ControladorOperadora
 
 app = QApplication(sys.argv)
 
-# Estilos: se cargan ANTES de crear/mostrar la ventana
 ruta_qss = Path(__file__).parent / "estilos.qss"
 print("Buscando QSS en:", ruta_qss, "| existe:", ruta_qss.exists())
 app.setStyleSheet(ruta_qss.read_text(encoding="utf-8"))
 
-modelo = Operadora()                                # M
-vista = Vista()                                     # V
-controlador = ControladorOperadora(modelo, vista)   # C
+modelo = Operadora()                                
+vista = Vista()                                     
+controlador = ControladorOperadora(modelo, vista)   
 
 vista.show()
 sys.exit(app.exec())

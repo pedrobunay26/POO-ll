@@ -4,7 +4,6 @@ class ControladorOperadora:
         self.vista = vista
 
         v = self.vista
-        # señal -> slot (las funciones van sin paréntesis)
         v.btn_registrar_tour.clicked.connect(self.registrar_tour)
         v.btn_limpiar_tour.clicked.connect(v.limpiar_tour)
         v.btn_buscar.clicked.connect(self.buscar)
@@ -16,20 +15,17 @@ class ControladorOperadora:
         v.btn_salir.clicked.connect(self.salir)
         v.tabs.currentChanged.connect(self.cambio_pestana)
 
-        # al iniciar: mostrar lo que hay guardado
         self.refrescar()
         self.reporte()
 
-    # ---------- utilidades ----------
     def refrescar(self):
         self.vista.mostrar_tours(self.modelo.tours)
         self.vista.mostrar_reservas(self.modelo.reservas)
 
     def cambio_pestana(self, indice):
-        if indice == 2:  # pestaña Reporte
+        if indice == 2: 
             self.reporte()
 
-    # ---------- opción 1: registrar tour ----------
     def registrar_tour(self):
         try:
             nombre, precio, cupos = self.vista.datos_tour()
@@ -45,7 +41,6 @@ class ControladorOperadora:
         self.refrescar()
         self.vista.limpiar_tour()
 
-    # ---------- opciones 2 y 4: mostrar y buscar ----------
     def ver_todos(self):
         self.vista.txt_buscar.clear()
         self.vista.mostrar_tours(self.modelo.tours)
@@ -60,7 +55,6 @@ class ControladorOperadora:
         else:
             self.vista.mensaje(f"{len(encontrados)} tour(s) encontrado(s)")
 
-    # ---------- opción 3: reservar cupos ----------
     def reservar(self):
         try:
             codigo, cantidad = self.vista.datos_reserva()
@@ -80,7 +74,6 @@ class ControladorOperadora:
         self.refrescar()
         self.vista.limpiar_reserva()
 
-    # ---------- opción 5: anular reserva ----------
     def anular(self):
         numero = self.vista.numero_reserva_seleccionada()
         if numero is None:
@@ -97,7 +90,6 @@ class ControladorOperadora:
         )
         self.refrescar()
 
-    # ---------- opción 7: reporte ----------
     def reporte(self):
         datos = self.modelo.reporte()
         self.vista.mostrar_reporte(
@@ -109,7 +101,6 @@ class ControladorOperadora:
             datos["pocos_cupos"],
         )
 
-    # ---------- opción 8: salir ----------
     def salir(self):
         self.modelo.guardar()
         self.vista.close()
