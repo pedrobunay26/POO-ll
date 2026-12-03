@@ -1,3 +1,5 @@
+# pyside6-designer   inicializador
+
 import sys
 from PyQt6.QtWidgets import *
 

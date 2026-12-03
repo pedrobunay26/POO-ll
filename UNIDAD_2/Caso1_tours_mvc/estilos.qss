@@ -1,0 +1,374 @@
+/* ==========================================================
+   TOURS CUENCA COLONIAL - Tema QSS
+   Paleta: azul noche (#1F2A44), terracota (#C8553D),
+           crema (#F7F3EC), gris suave (#E6E1D8)
+   ========================================================== */
+
+/* ---------- Base ---------- */
+QMainWindow, QWidget#centralwidget {
+    background-color: #F7F3EC;
+}
+
+QWidget {
+    font-family: "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-size: 13px;
+    color: #2B2B2B;
+}
+
+QLabel {
+    background: transparent;
+}
+
+/* ---------- Encabezado ---------- */
+QLabel#lbl_logo {
+    background-color: #C8553D;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    min-width: 64px;
+    max-width: 64px;
+    min-height: 64px;
+    max-height: 64px;
+    border-radius: 32px;
+    qproperty-alignment: AlignCenter;
+}
+
+QLabel#lbl_titulo {
+    color: #1F2A44;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+QLabel#lbl_subtitulo {
+    color: #C8553D;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* ---------- Pestañas ---------- */
+QTabWidget::pane {
+    border: 1px solid #E0D9CC;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    top: -1px;
+}
+
+QTabBar::tab {
+    background-color: #EDE7DB;
+    color: #5A6478;
+    padding: 10px 26px;
+    margin-right: 4px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    font-weight: 600;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #E3DBCB;
+    color: #1F2A44;
+}
+
+QTabBar::tab:selected {
+    background-color: #1F2A44;
+    color: #FFFFFF;
+}
+
+/* ---------- Tarjetas ---------- */
+QFrame#tarjeta_tour,
+QFrame#tarjeta_reserva,
+QFrame#tarjeta_reporte {
+    background-color: #FBF9F5;
+    border: 1px solid #E0D9CC;
+    border-radius: 12px;
+}
+
+QFrame#tarjeta_tour QLabel,
+QFrame#tarjeta_reserva QLabel,
+QFrame#tarjeta_reporte QLabel {
+    color: #1F2A44;
+    font-weight: 600;
+}
+
+QWidget#formLayoutWidget {
+    background: transparent;
+}
+
+/* ---------- Campos de texto ---------- */
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1.5px solid #D9D2C3;
+    border-radius: 8px;
+    padding: 7px 10px;
+    selection-background-color: #C8553D;
+    selection-color: #FFFFFF;
+}
+
+QLineEdit:hover {
+    border-color: #B9B0A0;
+}
+
+QLineEdit:focus {
+    border: 1.5px solid #C8553D;
+    background-color: #FFFFFF;
+}
+
+QLineEdit:disabled {
+    background-color: #EFEBE3;
+    color: #9A9A9A;
+}
+
+/* ---------- Botones (estilo base = secundario) ---------- */
+QPushButton {
+    background-color: #FFFFFF;
+    color: #1F2A44;
+    border: 1.5px solid #1F2A44;
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-weight: 700;
+    min-height: 20px;
+}
+
+QPushButton:hover {
+    background-color: #1F2A44;
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: #151D31;
+    color: #FFFFFF;
+}
+
+QPushButton:disabled {
+    background-color: #EFEBE3;
+    color: #A8A8A8;
+    border-color: #D9D2C3;
+}
+
+/* Botones principales (acción positiva) */
+QPushButton#btn_registrar_tour,
+QPushButton#btn_reservar,
+QPushButton#btn_buscar {
+    background-color: #C8553D;
+    color: #FFFFFF;
+    border: 1.5px solid #C8553D;
+}
+
+QPushButton#btn_registrar_tour:hover,
+QPushButton#btn_reservar:hover,
+QPushButton#btn_buscar:hover {
+    background-color: #B14630;
+    border-color: #B14630;
+}
+
+QPushButton#btn_registrar_tour:pressed,
+QPushButton#btn_reservar:pressed,
+QPushButton#btn_buscar:pressed {
+    background-color: #963A27;
+    border-color: #963A27;
+}
+
+/* Botones de limpiar: discretos */
+QPushButton#btn_limpiar_tour,
+QPushButton#btn_limpiar_reserva {
+    background-color: transparent;
+    color: #5A6478;
+    border: 1.5px solid #C9C2B3;
+}
+
+QPushButton#btn_limpiar_tour:hover,
+QPushButton#btn_limpiar_reserva:hover {
+    background-color: #EDE7DB;
+    color: #1F2A44;
+    border-color: #B9B0A0;
+}
+
+/* Botones de peligro */
+QPushButton#btn_anular,
+QPushButton#btn_salir {
+    background-color: #FFFFFF;
+    color: #B3261E;
+    border: 1.5px solid #B3261E;
+}
+
+QPushButton#btn_anular:hover,
+QPushButton#btn_salir:hover {
+    background-color: #B3261E;
+    color: #FFFFFF;
+}
+
+QPushButton#btn_anular:pressed,
+QPushButton#btn_salir:pressed {
+    background-color: #8C1D18;
+    color: #FFFFFF;
+}
+
+/* ---------- Tablas ---------- */
+QTableWidget {
+    background-color: #FFFFFF;
+    alternate-background-color: #F7F3EC;
+    border: 1px solid #E0D9CC;
+    border-radius: 10px;
+    gridline-color: transparent;
+    selection-background-color: #F3D9D1;
+    selection-color: #1F2A44;
+    outline: 0;
+}
+
+QTableWidget::item {
+    padding: 6px 8px;
+    border: none;
+}
+
+QTableWidget::item:hover {
+    background-color: #F9ECE7;
+}
+
+QHeaderView {
+    background-color: transparent;
+}
+
+QHeaderView::section {
+    background-color: #1F2A44;
+    color: #FFFFFF;
+    padding: 9px 8px;
+    border: none;
+    border-right: 1px solid #2D3A5C;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+QHeaderView::section:first {
+    border-top-left-radius: 8px;
+}
+
+QHeaderView::section:last {
+    border-top-right-radius: 8px;
+    border-right: none;
+}
+
+QTableCornerButton::section {
+    background-color: #1F2A44;
+    border: none;
+}
+
+/* ---------- Lista ---------- */
+QListWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #E0D9CC;
+    border-radius: 10px;
+    padding: 4px;
+    outline: 0;
+}
+
+QListWidget::item {
+    padding: 8px 10px;
+    border-radius: 6px;
+    color: #B3261E;
+    font-weight: 600;
+}
+
+QListWidget::item:hover {
+    background-color: #F9ECE7;
+}
+
+QListWidget::item:selected {
+    background-color: #F3D9D1;
+    color: #1F2A44;
+}
+
+/* ---------- Reporte: valores destacados ---------- */
+QLabel#lbl_total_tours,
+QLabel#lbl_cupos_disp,
+QLabel#lbl_activas,
+QLabel#lbl_anuladas,
+QLabel#lbl_recaudado {
+    font-size: 16px;
+    font-weight: 800;
+    color: #1F2A44;
+}
+
+QLabel#lbl_activas   { color: #2E7D32; }
+QLabel#lbl_anuladas  { color: #B3261E; }
+QLabel#lbl_recaudado { color: #C8553D; font-size: 20px; }
+
+QLabel#label_12 {
+    color: #1F2A44;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* ---------- Barra de estado ---------- */
+QLabel#lbl_estado {
+    color: #5A6478;
+    font-weight: 600;
+    padding: 4px 10px;
+    background-color: #EDE7DB;
+    border-radius: 10px;
+}
+
+QStatusBar {
+    background-color: #1F2A44;
+    color: #FFFFFF;
+}
+
+QMenuBar {
+    background-color: #1F2A44;
+    color: #FFFFFF;
+}
+
+/* ---------- Scrollbars ---------- */
+QScrollBar:vertical {
+    background: transparent;
+    width: 10px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical {
+    background: #C9C2B3;
+    border-radius: 4px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #C8553D;
+}
+
+QScrollBar:horizontal {
+    background: transparent;
+    height: 10px;
+    margin: 2px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #C9C2B3;
+    border-radius: 4px;
+    min-width: 30px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #C8553D;
+}
+
+QScrollBar::add-line, QScrollBar::sub-line,
+QScrollBar::add-page, QScrollBar::sub-page {
+    background: none;
+    border: none;
+    width: 0px;
+    height: 0px;
+}
+
+/* ---------- Tooltips y mensajes ---------- */
+QToolTip {
+    background-color: #1F2A44;
+    color: #FFFFFF;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+QMessageBox {
+    background-color: #F7F3EC;
+}
